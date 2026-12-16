@@ -1,4 +1,4 @@
-mport codecs
+import codecs
 from pathlib import Path
 
 BLOCK_SIZE = 64 * 1024
