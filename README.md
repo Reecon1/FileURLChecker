@@ -139,12 +139,12 @@ API-ключи в тестах не используются. Успешный �
 
 ## Документация
 
-[HTML-справочник функций и форматов данных](html/index.html) собран Sphinx
-из docstring рабочего кода. Откройте `html/index.html` локально в браузере.
+[HTML-справочник функций и форматов данных](docs/html/index.html) собран Sphinx
+из docstring рабочего кода. Откройте `docs/html/index.html` локально в браузере.
 GitHub показывает исходный HTML. Для пересборки выполните
 
 ```bash
-python -m sphinx -W -b html . html
+python -m sphinx -W -b html docs docs/html
 ```
 
 ## Ограничения
