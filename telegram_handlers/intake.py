@@ -39,7 +39,8 @@ PROMPTS = {
 }
 
 
-#начало заимствованного кода
+# начало заимствованного кода
+
 
 async def download_file(bot, doc, path: Path) -> None:
     """Скачивает документ с ограничением размера.
@@ -76,7 +77,8 @@ async def download_file(bot, doc, path: Path) -> None:
     if written != doc.file_size:
         raise ValueError("Размер отличается от заявленного.")
 
-#конец заимствованного кода
+# конец заимствованного кода
+
 
 def local_check(source: str, *args) -> dict:
     """Запускает локальный анализатор и обрабатывает его ошибки.
@@ -135,7 +137,8 @@ def file_checks(path: Path, meta: dict) -> dict:
         checks["file_reputation"] = {"status": "unavailable", "signals": []}
     return checks
 
-#начало заимствованного кода
+# начало заимствованного кода
+
 
 @router.message(CommandStart())
 async def start_handler(message: Message):
@@ -282,4 +285,4 @@ async def handle_error(event: ErrorEvent):
             logger.warning("Telegram недоступен")
     return True
 
-#конец заимствованного кода
+# конец заимствованного кода

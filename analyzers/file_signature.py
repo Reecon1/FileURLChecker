@@ -13,7 +13,8 @@ EXTENSIONS = {
     "ZIP": ("zip",), "PE": ("exe",), "TXT": ("txt",),
 }
 
-#начало заимствованного кода 
+# начало заимствованного кода
+
 
 def is_pe(path: Path) -> bool:
     """По пути path проверяет заголовки. Возвращает True для структуры PE.
@@ -55,6 +56,7 @@ def is_pe(path: Path) -> bool:
             return False
         return optional_size >= minimum
 
+
 def is_text(path: Path) -> bool:
     """Читает path блоками. Возвращает True для непустого UTF-8 текста.
 
@@ -81,7 +83,8 @@ def is_text(path: Path) -> bool:
         return False
     return found
 
-#конец заимствованного кода
+# конец заимствованного кода
+
 
 def detect_format(path: Path) -> str | None:
     """По содержимому path возвращает название формата или None.
